@@ -1,0 +1,31 @@
+export interface LoveLetterContent {
+  readonly salutation: string;
+  readonly paragraphs: readonly string[];
+  readonly closing: string;
+  readonly signature: string;
+}
+
+/**
+ * Full verbatim hidden love letter from Rafi to Oishee, printed continuously
+ * across the 360° bouquet wrapping paper and displayed in the readable modal.
+ * Zero truncation, zero modifications, zero hyphens or dashes.
+ */
+export const LOVE_LETTER: LoveLetterContent = {
+  salutation: 'My dearest Oishee,',
+  paragraphs: [
+    'If you are zooming in right now and squinting at the paper wrapped around your flowers, then you found my secret. I didn’t want this bouquet to just hold lilies. I wanted it to hold us, and every little piece of how you quietly walked into my life and somehow became my favorite part of every single day.',
+    'I still remember the very first day I met you like it happened five minutes ago. It was such a sweet, simple interaction, yet something about your presence completely disarmed me. You were just effortlessly adorable. I remember the exact way you looked at me, that soft, glossy light in your eyes, and I swear my brain went quiet for a second. I fell for your eyes almost instantly, and the moment you smiled, that was it for me. Your smile has this unfair kind of warmth to it; it doesn’t just brighten your face, it makes the entire room feel lighter.',
+    'A few days later, when we finally went out on a date together, I realized how dangerously easy it was to be around you. Watching you play pool with me, laughing over shots, and hanging out like we had known each other for years instead of days made me never want that hangout to end. Every single time we met after that, my feelings for you didn’t just grow; they settled in deeper and deeper, until thinking about you wasn’t even something I noticed doing anymore. It just became my default state.',
+    'And somehow, even when the day ended, we still couldn’t let go of each other. From the very first day we started talking, there we were playing Roblox together like two kids who refused to sleep. Those midnight game sessions and endless late night talks became the best hours of my day. It didn’t matter what we were playing or how tired we were. Just hearing you, talking to you in the quiet hours of the night, and hanging out every single night made even the most ordinary days feel special.',
+    'Then came that one night I will honestly never forget. I asked you to give me a nickname, expecting something funny or cute, and out of nowhere, you asked me, "Would you like me calling you my baby?" You couldn’t see how hard I blushed right then, so I’m confessing it now. My whole face went warm, my heart skipped straight past two beats, and all I could manage was, "Of course, yeah, I would love that." The first time you actually called me baby, something shifted inside me. Hearing that word from you felt like home, and I didn’t want anyone else in the world to ever call me that again.',
+    'After that, falling for you stopped being a slow thing. It happened all at once, day after day, moment after moment. And honestly, Oishee, you have no idea how hard it was for me to keep my mouth shut. Deep down, I kept telling myself, Don’t say it yet. It’s too early. Don’t make her feel rushed. I cared about you so much that I wanted to protect your pace, even if my own heart was already running miles ahead. Do you know how many times I said goodnight or goodbye to you with "I love you" sitting right on the tip of my tongue? I had to swallow those three words at the very last millisecond more times than I can count. Every goodbye felt unfinished because the thing I wanted to tell you most was the one thing I was holding back.',
+    'Then one day, I was scrolling and came across a post about a ring, and the second I saw it, I didn’t even think twice. My very first thought was, This ring would look perfect on my girl’s hand. In my head, it already belonged to you before I even held it. So I got it. I kept it safe with me, holding onto it quietly, waiting for the moment I wouldn’t have to bite back my feelings anymore.',
+    'And before we even got to the end of that week, there was our trip to SKS Tower to watch The Hunger Games. Sitting beside you in that dark theater, you reached over, grabbed my hand, and kissed me on my cheek while the movie played. Oishee, I don’t think I even watched the screen after that. In that single second, holding your hand with the warmth of your kiss still on my cheek, I felt like I had stepped straight into a dream I used to think only existed in my head. It was the kind of quiet, gentle moment you only ever wish to experience with the one person you truly love.',
+    'Then came December 20th. Right after you finished your exam, we went out, and I finally stopped holding everything inside. I looked at you, gave you that ring I had been keeping just for you, and told you the truth my heart had been trying to say for so long. I told you that I truly, deeply love you, that I wanted you to be my girlfriend, and that I want you to be mine forever. That day changed everything for me. Knowing you chose me back, knowing we were officially us from that day forward, is a feeling I’m going to carry for a very long time.',
+    'Two days later, on December 22nd, going on our movie date together felt surreal in the sweetest way. Everything was so calm, so happy, and so right, just sitting next to you knowing I didn’t have to hide how much you meant to me anymore. I could finally hold your hand, look at your adorable smile, and actually say "I love you" out loud instead of catching it at the last second.',
+    'This is only the beginning of our story, my love, and look how many memories you’ve already turned into my favorites. Thank you for your eyes, your laugh, your midnight company, your hand in mine, and for calling me your baby. Thank you for making loving you the easiest thing I have ever done.',
+    'You deserve the world, Oishee: every soft moment, every flower, and every promise kept. And for as long as you’ll let me, I’m going to spend every day trying to give it to you.',
+  ],
+  closing: 'Forever yours,',
+  signature: 'Rafi',
+};
